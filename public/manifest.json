@@ -1,0 +1,18 @@
+{
+  "name": "LAN Chat",
+  "short_name": "LAN Chat",
+  "description": "Instant local WiFi chat — no internet needed",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111b21",
+  "theme_color": "#128C7E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
